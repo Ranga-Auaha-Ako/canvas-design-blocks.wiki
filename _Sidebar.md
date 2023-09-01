@@ -1,10 +1,10 @@
 ### Table of Contents
 
-[Home](Home.md)
+[Home](Home)
 
-[Creating Elements with Svelte](creating/creating-svelte.md)
+[Creating Elements with Svelte](creating-svelte)
 
-- [`elementNameManager.ts`](files/elementManager.md)
-- [`elementName.ts`](files/element-svelte.md)
-- [`elementNameInner.svelte`](files/elementInner-svelte.md)
-- [`elementName.postcss`](files/elementStyles.md)
+- [`elementNameManager.ts`](elementManager)
+- [`elementName.ts`](element-svelte)
+- [`elementNameInner.svelte`](elementInner-svelte)
+- [`elementName.postcss`](elementStyles)
